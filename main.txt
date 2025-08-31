@@ -1,1 +1,1 @@
-Main branch content - UPDATED
+Main branch content - CONFLICTING VERSIONgit switch conflicting-branch!
